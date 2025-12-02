@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Paula Caseiro
+N:;Paula Caseiro;;;
+TITLE:Presidente do Conselho de Administração
+TEL;TYPE=CELL:+351917266473
+EMAIL;TYPE=INTERNET:paula.caseiro@vipex.pt
+URL:https://vipex25.github.io/paula-caseiro/
+item1.URL;type=pref:https://www.linkedin.com/in/paula-caseiro/
+item1.X-ABLabel:LinkedIn
+item2.URL;type=pref:https://www.vipex.pt/en/home
+item2.X-ABLabel:Website
+item3.URL;type=pref:https://maps.app.goo.gl/QeAVZR8oF2E2f2Xu5
+item3.X-ABLabel:Location
+END:VCARD
